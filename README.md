@@ -18,7 +18,7 @@
 3. Запустите игру в профиле Series S с рабочими флагами для B580:
 ```powershell
 \$env:RUST_LOG = 'error'
-powershell -ExecutionPolicy Bypass -Command "& '.\scripts\play-nvidia.ps1' -Exe 'ПУТЬ_К_GAME_SCARLETT_MASTER.EXE' -SeriesS -Dlss off -NoFrameGenReady -More @{VICTORY_HOST_WAVE='32'; VICTORY_NO_PIPELINE_LIBRARY='1'; VICTORY_LEAVE_OUT='02384a60fda6f2d0,731a39171b568298,8c8f0165ddd5199d,4cde906781d9b043'; VICTORY_TEXTURE_BUDGET_MB='4608'}"
+powershell -ExecutionPolicy Bypass -Command "& '.\scripts\play-nvidia.ps1' -Exe 'ПУТЬ_К_GAME_SCARLETT_MASTER.EXE' -SeriesS -Dlss off -NoFrameGenReady -More @{VICTORY_HOST_WAVE='32'; VICTORY_NO_PIPELINE_LIBRARY='1'; VICTORY_LEAVE_OUT='02384a60fda6f2d0,731a39171b568298,8c8f0165ddd5199d,4cde906781d9b043'}"
 ```
 
 ---
@@ -43,7 +43,7 @@ powershell -ExecutionPolicy Bypass -Command "& '.\scripts\play-nvidia.ps1' -Exe 
 3. Launch the game in Series S profile with Intel Arc flags:
 ```powershell
 \$env:RUST_LOG = 'error'
-powershell -ExecutionPolicy Bypass -Command "& '.\scripts\play-nvidia.ps1' -Exe 'PATH_TO_GAME_SCARLETT_MASTER.EXE' -SeriesS -Dlss off -NoFrameGenReady -More @{VICTORY_HOST_WAVE='32'; VICTORY_NO_PIPELINE_LIBRARY='1'; VICTORY_LEAVE_OUT='02384a60fda6f2d0,731a39171b568298,8c8f0165ddd5199d,4cde906781d9b043'; VICTORY_TEXTURE_BUDGET_MB='4608'}"
+powershell -ExecutionPolicy Bypass -Command "& '.\scripts\play-nvidia.ps1' -Exe 'PATH_TO_GAME_SCARLETT_MASTER.EXE' -SeriesS -Dlss off -NoFrameGenReady -More @{VICTORY_HOST_WAVE='32'; VICTORY_NO_PIPELINE_LIBRARY='1'; VICTORY_LEAVE_OUT='02384a60fda6f2d0,731a39171b568298,8c8f0165ddd5199d,4cde906781d9b043'}"
 ```
 
 ---
