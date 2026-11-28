@@ -1,0 +1,15 @@
+﻿/target/
+**/*.pdb
+**/*.dll
+**/*.exe
+**/*.lib
+/bin/
+/lib/
+/inc/
+/samples/
+/doc/
+/nvidia-sdk/
+/xess-sdk/
+victory.toml
+victory-settings.txt
+*.log
